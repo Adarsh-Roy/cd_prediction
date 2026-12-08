@@ -21,7 +21,7 @@ The fastest way to get the application running is with Docker and Docker Compose
 1.  **Clone the repository:**
 
     ```bash
-    git clone git remote add origin git@github.com:Adarsh-Roy/cd_prediction.git
+    git clone https://github.com/Adarsh-Roy/cd_prediction.git
     cd cd_prediction
     ```
 

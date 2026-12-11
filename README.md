@@ -6,7 +6,7 @@ This project is a web application that predicts the drag coefficient (Cd) of a v
 
 The models and methods used in this project are based on the following research paper. The paper provides a detailed explanation of the data processing, model architecture, and experimental results.
 
-**[→ Read the Full Research Paper (PDF)](./Cd_Prediction_Research_Paper.pdf)**
+**[→ Read the Full Research Paper (arXiv)](https://arxiv.org/abs/2601.02112)**
 
 ## Quickstart: Running the Application Locally
 
